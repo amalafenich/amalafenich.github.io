@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 700" width="880" height="700" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="How DocDialogue works">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8fa0ff"/></marker>
+<style>
+.t{font-size:21px;font-weight:700;fill:#f2f4ff;text-anchor:middle}
+.d{font-size:16px;fill:#b4bce0;text-anchor:middle}
+.f{font-size:13.5px;fill:#8fa0ff;text-anchor:middle;font-family:Consolas,Menlo,monospace}
+.h{font-size:19px;font-weight:700}
+.c1{fill:#151c3d;stroke:#2f3a72;stroke-width:1.5}
+.c2{fill:#201d14;stroke:#6e5f22;stroke-width:1.5}
+.c3{fill:#0f2a22;stroke:#1f6b50;stroke-width:1.5}
+.ic{fill:none;stroke:#8fa0ff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.gc{fill:#22a06b}
+</style></defs>
+<rect width="880" height="700" rx="20" fill="#0b1126"/>
+<text x="440.0" y="58" text-anchor="middle" font-size="34" font-weight="800" fill="#f2f4ff">How DocDialogue works</text>
+<text x="30" y="108" class="h" fill="#8fa0ff">1. Document preparation (done once)</text><rect x="30" y="118" width="820" height="4" rx="2" fill="#8fa0ff" opacity=".28"/>
+<text x="30" y="414" class="h" fill="#ffd84a">2. For every question</text><rect x="30" y="424" width="820" height="4" rx="2" fill="#ffd84a" opacity=".85"/>
+<g transform="translate(30,136)"><rect class="c1" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">Reading</text>
+<g transform="translate(74,58)"><path class="ic" d="M6 2h22l12 12v36a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z"/><path class="ic" d="M12 26h22M12 34h22M12 42h14"/></g>
+<text x="95.0" y="148" class="d">PDF or web page:</text>
+<text x="95.0" y="170" class="d">text, tables,</text>
+<text x="95.0" y="192" class="d">links and OCR</text>
+<text x="95.0" y="216" class="f">pdf_loader.py</text>
+</g>
+<g transform="translate(240,136)"><rect class="c1" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">Chunking</text>
+<g transform="translate(55,58)"><rect class="ic" x="0" y="0" width="80" height="14" rx="4"/><rect class="ic" x="0" y="22" width="80" height="14" rx="4"/><rect class="ic" x="0" y="44" width="80" height="14" rx="4"/></g>
+<text x="95.0" y="148" class="d">Reasonably sized</text>
+<text x="95.0" y="170" class="d">passages; tables</text>
+<text x="95.0" y="192" class="d">and links apart</text>
+<text x="95.0" y="216" class="f">chunking.py</text>
+</g>
+<g transform="translate(450,136)"><rect class="c1" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">Embeddings</text>
+<g transform="translate(56,58)"><circle class="ic" cx="8" cy="8" r="6"/><circle class="ic" cx="40" cy="8" r="6"/><circle class="ic" cx="72" cy="8" r="6"/><circle class="ic" cx="8" cy="34" r="6"/><circle class="ic" cx="40" cy="34" r="6"/><circle class="ic" cx="72" cy="34" r="6"/><circle class="ic" cx="8" cy="60" r="6"/><circle class="ic" cx="40" cy="60" r="6"/><circle class="ic" cx="72" cy="60" r="6"/></g>
+<text x="95.0" y="148" class="d">Each passage becomes</text>
+<text x="95.0" y="170" class="d">a list of numbers</text>
+<text x="95.0" y="192" class="d">(its “meaning”)</text>
+<text x="95.0" y="216" class="f">multilingual-e5-small</text>
+</g>
+<g transform="translate(660,136)"><rect class="c1" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">ChromaDB index</text>
+<g transform="translate(61,58)"><ellipse class="ic" cx="34" cy="10" rx="30" ry="9"/><path class="ic" d="M4 10v44c0 5 13 9 30 9s30-4 30-9V10M4 32c0 5 13 9 30 9s30-4 30-9"/></g>
+<text x="95.0" y="148" class="d">Vectors saved on</text>
+<text x="95.0" y="170" class="d">the computer's</text>
+<text x="95.0" y="192" class="d">disk</text>
+<text x="95.0" y="216" class="f">vector_store.py</text>
+</g>
+<g transform="translate(30,442)"><rect class="c2" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">Your question</text>
+<g transform="translate(67,58)"><circle class="ic" cx="16" cy="12" r="10"/><path class="ic" d="M0 50a16 14 0 0 1 32 0z" transform="translate(12 -2)"/></g>
+<text x="95.0" y="148" class="d">“What are the</text>
+<text x="95.0" y="170" class="d">goals of the</text>
+<text x="95.0" y="192" class="d">project?”</text>
+</g>
+<g transform="translate(240,442)"><rect class="c2" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">Search</text>
+<g transform="translate(64,58)"><circle class="ic" cx="26" cy="26" r="20"/><path class="ic" d="M41 41l20 20"/></g>
+<text x="95.0" y="148" class="d">Embeddings + keywords</text>
+<text x="95.0" y="170" class="d">(BM25): the most</text>
+<text x="95.0" y="192" class="d">useful passages</text>
+<text x="95.0" y="216" class="f">retriever.py</text>
+</g>
+<g transform="translate(450,442)"><rect class="c2" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">Answer</text>
+<g transform="translate(60,58)"><path class="ic" d="M6 4h60a4 4 0 0 1 4 4v38a4 4 0 0 1-4 4H30L14 64V50H6a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z"/><path class="ic" d="M16 20h38M16 32h24"/></g>
+<text x="95.0" y="148" class="d">The local model</text>
+<text x="95.0" y="170" class="d">writes the answer</text>
+<text x="95.0" y="192" class="d">from these passages</text>
+<text x="95.0" y="216" class="f">Ollama · qwen2.5:3b</text>
+</g>
+<g transform="translate(660,442)"><rect class="c3" width="190" height="232" rx="16"/>
+<text x="95.0" y="40" class="t">Sources</text>
+<g transform="translate(64,58)"><circle class="gc" cx="31" cy="31" r="28"/><path d="M18 32l9 9 17-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="95.0" y="148" class="d">Every answer cites</text>
+<text x="95.0" y="170" class="d">its file and pages:</text>
+<text x="95.0" y="192" class="d">projetsFM.pdf · p. 3</text>
+</g>
+<path d="M222 252H238" stroke="#8fa0ff" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M432 252H448" stroke="#8fa0ff" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M642 252H658" stroke="#8fa0ff" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M222 558H238" stroke="#8fa0ff" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M432 558H448" stroke="#8fa0ff" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M642 558H658" stroke="#8fa0ff" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M755.0 370V392H335.0V440" fill="none" stroke="#8fa0ff" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+</svg>
