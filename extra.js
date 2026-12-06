@@ -53,7 +53,7 @@ const FR = {
 "Teamwork":"Travail d'équipe","Organization":"Organisation","Problem solving":"Résolution de problèmes",
 "RESUME":"RÉSUMÉ","Download my":"Télécharger mon","CV.":"CV.","View ↗":"Voir ↗","Open in new tab ↗":"Ouvrir dans un nouvel onglet ↗","CV in English":"CV en anglais","CV in French":"CV en français","Download ⤓":"Télécharger ⤓",
 "CONTACT":"CONTACT","Let's work together":"Travaillons ensemble","An internship, a project or a collaboration? Write to me, I reply quickly.":"Un stage, un projet ou une collaboration ? Écrivez-moi, je réponds rapidement.",
-"© 2026 First Last · Big Data & AI Engineer · ENSA Tétouan":"© 2026 First Last · Ingénieure Big Data & IA · ENSA Tétouan",
+"© 2026 Amal Afenich · Big Data & AI Engineer · ENSA Tétouan":"© 2026 Amal Afenich · Ingénieure Big Data & IA · ENSA Tétouan",
 "Overview":"Aperçu","The challenge":"Le défi","My approach":"Mon approche","Results":"Résultats","Tech stack":"Technologies","View code on GitHub ↗":"Voir le code sur GitHub ↗",
 /* texts of the project details window */
 "Write 2 or 3 sentences presenting the project: what it is, who it is for and why you built it.":"Écrivez 2 ou 3 phrases pour présenter le projet : ce que c'est, pour qui et pourquoi vous l'avez construit.",
@@ -194,7 +194,36 @@ const FR = {
 "With my team of five, I took part in Game4Health, a 48-hour hackathon held at iSMAGi in Rabat. The challenge: create the game that heals, by imagining, wiring, coding and pitching a solution at the crossroads of gaming and health, with IoT, game and VR development, and artificial intelligence.":"Avec mon équipe de cinq personnes, j'ai participé à Game4Health, un hackathon de 48 heures organisé à l'iSMAGi à Rabat. Le défi : créer le jeu qui soigne, en imaginant, câblant, codant et présentant une solution à l'intersection du jeu vidéo et de la santé, avec l'IoT, le développement de jeux et de VR, et l'intelligence artificielle.",
 "Smart City":"Smart City",
 "IoT":"IoT",
-"Game & VR":"Jeu & VR"
+"Game & VR":"Jeu & VR",
+/* ===== project 06 (DocDialogue) and skills ===== */
+"06 / PROJECT":"06 / PROJET",
+"GENERATIVE AI · RAG · NLP":"IA GÉNÉRATIVE · RAG · NLP",
+"DocDialogue: chat with your PDFs (RAG)":"DocDialogue : discutez avec vos PDF (RAG)",
+"Chatbot that answers questions about PDFs and web pages and cites its sources: text, tables and links are extracted and indexed, then a local LLM answers from the best passages found by a hybrid search.":"Chatbot qui répond aux questions sur des PDF et des pages web en citant ses sources : le texte, les tableaux et les liens sont extraits et indexés, puis un LLM local répond à partir des meilleurs passages trouvés par une recherche hybride.",
+"DocDialogue is a chatbot that answers questions about your own PDFs and web pages and tells you where each answer comes from. The text, the tables and the links of a document are extracted and indexed, then a local language model (Ollama) writes the answer from the most relevant passages only. Everything runs on the computer: no paid API and no document sent to an online service.":"DocDialogue est un chatbot qui répond aux questions sur vos propres PDF et pages web et indique d'où vient chaque réponse. Le texte, les tableaux et les liens d'un document sont extraits et indexés, puis un modèle de langage local (Ollama) rédige la réponse à partir des seuls passages les plus pertinents. Tout fonctionne sur l'ordinateur : aucune API payante et aucun document envoyé à un service en ligne.",
+"A small local model easily mixes up the rows of a table, skips items of a list or invents an answer when the information is missing. The chatbot therefore had to read tables and links properly, give the model the right passages and admit when the document does not contain the answer.":"Un petit modèle local mélange facilement les lignes d'un tableau, saute des éléments d'une liste ou invente une réponse quand l'information manque. Le chatbot devait donc lire correctement les tableaux et les liens, donner au modèle les bons passages et reconnaître quand le document ne contient pas la réponse.",
+"Extracted text, tables and links with Docling (accurate table mode) and PyMuPDF, with OCR switched on automatically only when the PDF is a scan; web pages can be loaded from a URL too.":"Extraction du texte, des tableaux et des liens avec Docling (mode tableaux précis) et PyMuPDF, l'OCR n'étant activé automatiquement que si le PDF est un scan ; les pages web peuvent aussi être chargées depuis une URL.",
+"Split the text into passages of at most 1,000 characters with a 200-character overlap, and turned every table row and every link into its own passage so that rows are never mixed.":"Découpage du texte en passages d'au plus 1 000 caractères avec 200 caractères de chevauchement, et transformation de chaque ligne de tableau et de chaque lien en passage à part pour que les lignes ne soient jamais mélangées.",
+"Embedded the passages with the multilingual-e5-small model (sentence-transformers) and saved the vectors in a ChromaDB index on disk.":"Calcul des embeddings des passages avec le modèle multilingual-e5-small (sentence-transformers) et sauvegarde des vecteurs dans un index ChromaDB sur disque.",
+"Built a hybrid search that merges semantic search (embeddings) and keyword search (BM25) with Reciprocal Rank Fusion, so that both the meaning and exact names or acronyms are found.":"Construction d'une recherche hybride qui fusionne la recherche sémantique (embeddings) et la recherche par mots-clés (BM25) avec la Reciprocal Rank Fusion, afin de retrouver à la fois le sens et les noms ou sigles exacts.",
+"Sent short documents to the model whole and longer ones as the 8 best passages, adding every table or link when the question asks about them.":"Envoi des documents courts en entier au modèle et des documents longs sous forme des 8 meilleurs passages, en ajoutant tous les tableaux ou tous les liens quand la question les concerne.",
+"Generated the answer with qwen2.5:3b through Ollama (temperature 0, streamed, last two exchanges kept for follow-up questions), with a prompt that keeps the model to the context, makes it copy names and links exactly and say when the information is missing.":"Génération de la réponse avec qwen2.5:3b via Ollama (température 0, affichage progressif, deux derniers échanges conservés pour les questions de suivi), avec un prompt qui cantonne le modèle au contexte, lui fait recopier exactement les noms et les liens et avouer quand l'information manque.",
+"Built a Streamlit app with saved conversations, several documents at once, a library of already processed documents, tabs showing the extracted tables, links and text, and a dark mode.":"Création d'une application Streamlit avec discussions sauvegardées, plusieurs documents à la fois, une bibliothèque de documents déjà traités, des onglets montrant les tableaux, les liens et le texte extraits, et un mode sombre.",
+"Documented the whole build in one step-by-step notebook (in French) that also regenerates the source code and the application.":"Documentation de toute la construction dans un seul notebook pas à pas (en français) qui régénère aussi le code source et l'application.",
+"Every answer comes with its sources: the document name and the page numbers of the passages used.":"Chaque réponse est accompagnée de ses sources : le nom du document et les numéros de page des passages utilisés.",
+"Checked with an automatic keyword test: 4/4 on the sample projects PDF, then 10/10 on two other PDFs (one in English, one in French, 5 questions each). In each, one question had no answer in the document and the chatbot said so instead of inventing one.":"Vérifié avec un test automatique par mots-clés : 4/4 sur le PDF d'exemple des projets, puis 10/10 sur deux autres PDF (un en anglais, un en français, 5 questions chacun). Dans chacun, une question n'avait pas de réponse dans le document et le chatbot l'a dit au lieu d'en inventer une.",
+"Fully local pipeline (model, embeddings and index), reusable on any PDF or web page.":"Pipeline entièrement local (modèle, embeddings et index), réutilisable sur n'importe quel PDF ou page web.",
+"Python & Backend":"Python & backend",
+"LLMs, Generative AI & AI Agents":"LLM, IA générative & agents IA",
+"SQL & Databases":"SQL & bases de données",
+"Software Engineering, MLOps & Cloud":"Génie logiciel, MLOps & cloud",
+"Data Engineering & Automation":"Data engineering & automatisation",
+"Dashboards & BI":"Tableaux de bord & BI",
+"Generative AI":"IA générative",
+"Time-series forecasting":"Prévision de séries temporelles",
+"Anomaly detection":"Détection d'anomalies",
+"Regression":"Régression",
+"Computer vision":"Vision par ordinateur"
 };
 const T = s => document.documentElement.lang === 'fr' && FR[s] ? FR[s] : s;
 
@@ -211,6 +240,7 @@ const T = s => document.documentElement.lang === 'fr' && FR[s] ? FR[s] : s;
       const v = l === 'fr' ? FR[o.trim().replace(/\s+/g, ' ')] : null;
       n.nodeValue = v ? o.replace(o.trim(), () => v) : o;
     });
+    document.querySelectorAll('img[data-fr]').forEach(i => { if (!i.dataset.en) i.dataset.en = i.getAttribute('src'); i.setAttribute('src', l === 'fr' ? i.dataset.fr : i.dataset.en); });
     document.title = l === 'fr' ? title.replace('Big Data & AI Engineer', 'Ingénieure Big Data & IA') : title;
     sw.forEach(b => { const on = b.dataset.l === l; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
     try { localStorage.setItem('lang', l); } catch (e) {}
